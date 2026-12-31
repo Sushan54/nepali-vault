@@ -1,0 +1,6 @@
+{
+  "name": "Nepal Cultural Vault",
+  "description": "Digital heritage archive, interactive cultural map, curated travel itineraries, and AI cultural curator for Nepal's temples, living traditions, and Himalayan landscapes.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
